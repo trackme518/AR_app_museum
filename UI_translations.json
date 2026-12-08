@@ -207,7 +207,14 @@
                 "knowledge.uploadedSuccess": "Das Dokument wurde hochgeladen und zur Wissensdatenbank hinzugefügt.",
                 "knowledge.uploadFailed": "Das Dokument konnte nicht hochgeladen werden.",
                 "knowledge.removedSuccess": "Das Dokument wurde entfernt.",
-                "knowledge.deleteFailed": "Das Dokument konnte nicht gelöscht werden."
+                "knowledge.deleteFailed": "Das Dokument konnte nicht gelöscht werden.",
+                "character.selectedMarker": "Ausgewählter Marker",
+                "settings.publicAccess": "Öffentlicher AR-Zugriff",
+                "settings.requireLogin": "Anmeldung für öffentliche AR erforderlich",
+                "settings.requireLoginHelp": "Wenn aktiviert, werden anonyme Besucher zur Anmeldeseite weitergeleitet, bevor sie eine Ausstellung auswählen oder AR starten können.",
+                "settings.save": "Einstellungen speichern",
+                "settings.saved": "Einstellungen gespeichert.",
+                "settings.saveFailed": "Einstellungen konnten nicht gespeichert werden."
             }
         },
         "en-US": {
@@ -608,7 +615,14 @@
                 "knowledge.uploadedSuccess": "Le document a été téléversé et ajouté à la base de connaissances.",
                 "knowledge.uploadFailed": "Le document n’a pas pu être téléversé.",
                 "knowledge.removedSuccess": "Le document a été retiré.",
-                "knowledge.deleteFailed": "Le document n’a pas pu être supprimé."
+                "knowledge.deleteFailed": "Le document n’a pas pu être supprimé.",
+                "character.selectedMarker": "Marqueur sélectionné",
+                "settings.publicAccess": "Accès AR public",
+                "settings.requireLogin": "Exiger une connexion pour l'AR public",
+                "settings.requireLoginHelp": "Lorsque cette option est activée, les visiteurs anonymes sont redirigés vers la page de connexion avant de pouvoir sélectionner une exposition ou démarrer l'AR.",
+                "settings.save": "Enregistrer les paramètres",
+                "settings.saved": "Paramètres enregistrés.",
+                "settings.saveFailed": "Les paramètres n'ont pas pu être enregistrés."
             }
         },
         "cs-CZ": {
@@ -1009,7 +1023,14 @@
                 "knowledge.uploadedSuccess": "El documento se subió y se añadió a la base de conocimiento.",
                 "knowledge.uploadFailed": "No se pudo subir el documento.",
                 "knowledge.removedSuccess": "El documento se ha quitado.",
-                "knowledge.deleteFailed": "No se pudo eliminar el documento."
+                "knowledge.deleteFailed": "No se pudo eliminar el documento.",
+                "character.selectedMarker": "Marcador seleccionado",
+                "settings.publicAccess": "Acceso público a RA",
+                "settings.requireLogin": "Requerir inicio de sesión para RA pública",
+                "settings.requireLoginHelp": "Cuando está activado, los visitantes anónimos son redirigidos a la página de inicio de sesión antes de poder seleccionar una exposición o iniciar la RA.",
+                "settings.save": "Guardar ajustes",
+                "settings.saved": "Ajustes guardados.",
+                "settings.saveFailed": "No se pudieron guardar los ajustes."
             }
         },
         "pl-PL": {
@@ -1206,7 +1227,14 @@
                 "knowledge.uploadedSuccess": "Dokument został przesłany i dodany do bazy wiedzy.",
                 "knowledge.uploadFailed": "Nie udało się przesłać dokumentu.",
                 "knowledge.removedSuccess": "Dokument został usunięty.",
-                "knowledge.deleteFailed": "Nie udało się usunąć dokumentu."
+                "knowledge.deleteFailed": "Nie udało się usunąć dokumentu.",
+                "character.selectedMarker": "Wybrany znacznik",
+                "settings.publicAccess": "Publiczny dostęp AR",
+                "settings.requireLogin": "Wymagaj logowania do publicznego AR",
+                "settings.requireLoginHelp": "Po włączeniu tej opcji anonimowi użytkownicy są przekierowywani na stronę logowania przed wybraniem wystawy lub rozpoczęciem AR.",
+                "settings.save": "Zapisz ustawienia",
+                "settings.saved": "Ustawienia zostały zapisane.",
+                "settings.saveFailed": "Nie udało się zapisać ustawień."
             }
         },
         "sk-SK": {
@@ -1403,7 +1431,14 @@
                 "knowledge.uploadedSuccess": "Dokument bol nahraný a pridaný do znalostnej databázy.",
                 "knowledge.uploadFailed": "Dokument sa nepodarilo nahrať.",
                 "knowledge.removedSuccess": "Dokument bol odstránený.",
-                "knowledge.deleteFailed": "Dokument sa nepodarilo odstrániť."
+                "knowledge.deleteFailed": "Dokument sa nepodarilo odstrániť.",
+                "character.selectedMarker": "Vybraný značkovač",
+                "settings.publicAccess": "Verejný prístup k AR",
+                "settings.requireLogin": "Vyžadovať prihlásenie pre verejné AR",
+                "settings.requireLoginHelp": "Ak je táto možnosť povolená, anonymní návštevníci budú pred výberom výstavy alebo spustením AR presmerovaní na prihlasovaciu stránku.",
+                "settings.save": "Uložiť nastavenia",
+                "settings.saved": "Nastavenia boli uložené.",
+                "settings.saveFailed": "Nastavenia sa nepodarilo uložiť."
             }
         },
         "it-IT": {
@@ -1600,7 +1635,14 @@
                 "knowledge.uploadedSuccess": "Il documento è stato caricato e aggiunto alla base di conoscenza.",
                 "knowledge.uploadFailed": "Impossibile caricare il documento.",
                 "knowledge.removedSuccess": "Il documento è stato rimosso.",
-                "knowledge.deleteFailed": "Impossibile eliminare il documento."
+                "knowledge.deleteFailed": "Impossibile eliminare il documento.",
+                "character.selectedMarker": "Marcatore selezionato",
+                "settings.publicAccess": "Accesso AR pubblico",
+                "settings.requireLogin": "Richiedi login per AR pubblica",
+                "settings.requireLoginHelp": "Quando abilitato, i visitatori anonimi vengono reindirizzati alla pagina di login prima di poter selezionare una mostra o avviare l'AR.",
+                "settings.save": "Salva impostazioni",
+                "settings.saved": "Impostazioni salvate.",
+                "settings.saveFailed": "Impossibile salvare le impostazioni."
             }
         },
         "ja-JP": {
@@ -1797,7 +1839,14 @@
                 "knowledge.uploadedSuccess": "ドキュメントがアップロードされ、ナレッジベースに追加されました。",
                 "knowledge.uploadFailed": "ドキュメントをアップロードできませんでした。",
                 "knowledge.removedSuccess": "ドキュメントが削除されました。",
-                "knowledge.deleteFailed": "ドキュメントを削除できませんでした。"
+                "knowledge.deleteFailed": "ドキュメントを削除できませんでした。",
+                "character.selectedMarker": "選択されたマーカー",
+                "settings.publicAccess": "パブリックARアクセス",
+                "settings.requireLogin": "パブリックARにログインを必須にする",
+                "settings.requireLoginHelp": "有効にすると、匿名ユーザーは展示を選択したりARを開始したりする前に、ログインページへリダイレクトされます。",
+                "settings.save": "設定を保存",
+                "settings.saved": "設定を保存しました。",
+                "settings.saveFailed": "設定を保存できませんでした。"
             }
         },
         "ko-KR": {
@@ -1994,7 +2043,14 @@
                 "knowledge.uploadedSuccess": "문서가 업로드되어 지식 베이스에 추가되었습니다.",
                 "knowledge.uploadFailed": "문서를 업로드할 수 없습니다.",
                 "knowledge.removedSuccess": "문서가 삭제되었습니다.",
-                "knowledge.deleteFailed": "문서를 삭제할 수 없습니다."
+                "knowledge.deleteFailed": "문서를 삭제할 수 없습니다.",
+                "character.selectedMarker": "선택된 마커",
+                "settings.publicAccess": "공개 AR 액세스",
+                "settings.requireLogin": "공개 AR에 로그인 필요",
+                "settings.requireLoginHelp": "활성화 시, 익명 방문자는 전시를 선택하거나 AR을 시작하기 전에 로그인 페이지로 리디렉션됩니다.",
+                "settings.save": "설정 저장",
+                "settings.saved": "설정이 저장되었습니다.",
+                "settings.saveFailed": "설정을 저장할 수 없습니다."
             }
         }
     }
