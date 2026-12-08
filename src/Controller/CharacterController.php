@@ -81,7 +81,7 @@ class CharacterController extends AbstractController
             videoTalkFile: $files['video_talk'] ?? null,
             videoSpecialFile: $files['video_special'] ?? null,
             markerOrientation: $data['marker_orientation'] ?? 'stand',
-            greenscreen: isset($data['greenscreen']) && $data['greenscreen'] === true,
+            greenscreen: filter_var($data['greenscreen'] ?? false, FILTER_VALIDATE_BOOLEAN),
             sourceLocale: isset($data['source_locale']) && is_string($data['source_locale'])
                 ? $data['source_locale'] : null,
             scaleMultiplier: (float)($data['scale_multiplier'] ?? 1.0),
